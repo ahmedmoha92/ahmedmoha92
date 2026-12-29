@@ -14,13 +14,13 @@
 
 ### 🛠️ Core Stack
 
-**ML/CV:** Python · scikit-learn · XGBoost · pandas · OpenCV · YOLOv8 · TensorFlow/Keras
+- **ML/CV:** Python · scikit-learn · XGBoost · pandas · OpenCV · YOLOv8 · TensorFlow/Keras
 
-**Deployment:** Docker · TFLite
+- **Deployment:** Docker · TFLite
 
-**Data/BI:** Power BI · Tableau · SQL
+- **Data/BI:** Power BI · Tableau · SQL
 
-**Also:** React · TypeScript · n8n (automation)
+- **Also:** React · TypeScript · n8n (automation)
 
 ### 🎯 Currently
 
